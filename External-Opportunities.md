@@ -1,0 +1,5 @@
+SADK Industries plans on attending one of the world's largest healthcare conferences held in Las Vegas, NV, HLTH! This event will help us connect with thousands of innovative health and tech companies to further our goal’s of helping consumers everywhere as well as meeting potential investors and collaborative partners. HLTH offers 1:1 matchmaking opportunities to budding health startup companies like SADK Industries in a series of 10-15 minute meetings with investor companies such as Rock Health Capital, that has digital healthcare in the forefront of its investments. We hope to present the revolutionary SADK App as part of their Startup Pitch Competition in the hopes to get our business out to the eyes of eager investors. 
+
+https://www.hlth.com/2023event/startups
+
+https://rockhealthcapital.com/
