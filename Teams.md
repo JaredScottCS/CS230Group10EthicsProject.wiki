@@ -7,6 +7,6 @@ Jared Scott is the CEO of SADK Industries. He is currently enrolled in a Bachelo
 # Jesus Aguayo
 <div align="center">
    <!-- reminder to add an image! -->
-   <img src="" alt="Jesus Aguayo Biography Picture" height="500em">
+   <img src="https://github.com/JaredScottCS/CS230Group10EthicsProject/assets/111254157/28508c4a-bcd9-4dd4-8c13-3975dd77a005" alt="Jesus Aguayo Biography Picture" height="500em">
 </div>
 At SADK Industries, Jesus Aguayo is the Chief Marketing Officer (CMO). Currently, Jesus is enrolled at California State University East Bay (CSUEB) pursuing a major in Computer Science and a minor in Mathematics. In the past, Jesus delved into the world of arts. Adobe Photoshop, Adobe Premier Pro, and Blender. While not a professional, Jesus has experimented and tested the previously mentioned software to create and direct image visuals and stories through images and animations. Using these skills, Jesus has partnered with Jared Scott, Ohenewaa Darko, and Sadiyah Khan to create SADK Industries. There, Jesus has maintained and developed his creations to market the products and services of SADK Industries. Hoping for the world to see what SADK Industries has to offer.
