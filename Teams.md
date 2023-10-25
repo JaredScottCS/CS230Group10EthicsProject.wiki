@@ -1,10 +1,10 @@
-### Jared Scott
+# Jared Scott
 <div align="center">
    <img src="https://github.com/JaredScottCS/CS230Group10EthicsProject/assets/102716078/90656293-4f85-4e51-b978-be98b8f2822a" alt="Jared Scott Biography Picture" height="500em">
 </div>
 Jared Scott is the CEO of SADK Industries. He is currently enrolled in a Bachelor of Computer Science program at California State University East Bay. Jared and his teammates founded and developed SADK Industries and the SADK App while attending the university with the intent of helping the average consumer make the best possible health choices for them. Jared works to expand the reach of SADK Industries by finding suitable sponsors and collaborators to help further the company's goals. Jared is committed to ensuring user safety and comfortability when interacting with any SADK Industries developments as well as keeping a healthy work environment for his employees. 
 
-### Jesus Aguayo
+# Jesus Aguayo
 <div align="center">
    <!-- reminder to add an image! -->
    <img src="" alt="Jesus Aguayo Biography Picture" height="500em">
