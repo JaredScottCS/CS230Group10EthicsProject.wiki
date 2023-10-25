@@ -1,5 +1,12 @@
 ### Jared Scott
 <div align="center">
-   <img src="https://github.com/JaredScottCS/CS230Group10EthicsProject/assets/102716078/90656293-4f85-4e51-b978-be98b8f2822a" alt="Jared Scott Biography Picutre" height="500em">
+   <img src="https://github.com/JaredScottCS/CS230Group10EthicsProject/assets/102716078/90656293-4f85-4e51-b978-be98b8f2822a" alt="Jared Scott Biography Picture" height="500em">
 </div>
-Jared Scott is the CEO of SADK Industries. He is currently enrolled in a Bachelors of Computer Science program at California State University East Bay. Jared and his teammates founded and developed SADK Industries and the SADK App while attending the university with the intent of helping the average consumer make the best possible health choices for them. Jared works to expand the reach of SADK Industries by finding suitable sponsors and collaborators to help further the companies' goals. Jared is committed to ensuring user saftey and comfortability when interacting with any SADK Industries developments as well as keeping a healthy work environment for his employees. 
+Jared Scott is the CEO of SADK Industries. He is currently enrolled in a Bachelor of Computer Science program at California State University East Bay. Jared and his teammates founded and developed SADK Industries and the SADK App while attending the university with the intent of helping the average consumer make the best possible health choices for them. Jared works to expand the reach of SADK Industries by finding suitable sponsors and collaborators to help further the company's goals. Jared is committed to ensuring user safety and comfortability when interacting with any SADK Industries developments as well as keeping a healthy work environment for his employees. 
+
+### Jesus Aguayo
+<div align="center">
+   <!-- reminder to add an image! -->
+   <img src="" alt="Jesus Aguayo Biography Picture" height="500em">
+</div>
+At SADK Industries, Jesus Aguayo is the Chief Marketing Officer (CMO). Currently, Jesus is enrolled at California State University East Bay (CSUEB) pursuing a major in Computer Science and a minor in Mathematics. In the past, Jesus delved into the world of arts. Adobe Photoshop, Adobe Premier Pro, and Blender. While not a professional, Jesus has experimented and tested the previously mentioned software to create and direct image visuals and stories through images and animations. Using these skills, Jesus has partnered with Jared Scott, Ohenewaa Darko, and Sadiyah Khan to create SADK Industries. There, Jesus has maintained and developed his creations to market the products and services of SADK Industries. Hoping for the world to see what SADK Industries has to offer.
