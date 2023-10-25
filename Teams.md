@@ -4,6 +4,12 @@
 </div>
 Jared Scott is the CEO of SADK Industries. He is currently enrolled in a Bachelor of Computer Science program at California State University East Bay. Jared and his teammates founded and developed SADK Industries and the SADK App while attending the university with the intent of helping the average consumer make the best possible health choices for them. Jared works to expand the reach of SADK Industries by finding suitable sponsors and collaborators to help further the company's goals. Jared is committed to ensuring user safety and comfortability when interacting with any SADK Industries developments as well as keeping a healthy work environment for his employees. 
 
+# Ohenewaa Darko
+<div align="center">
+   <img src="https://github.com/JaredScottCS/CS230Group10EthicsProject/assets/144156326/0c341673-95c5-4da6-b43a-742c3096cb47" alt="Ohenewaa Darko Biography Picture" height="500em">
+</div>
+At SADK Industries, Ohenewaa Darko is the Chief Operating Officer (COO). Ohenewaa is currently studying at California State University, East Bay in pursuit of a Bachelors degree in Computer Science. In previous years, Ohenewaa has worked with Care Agency Management Application company (CAMA) in the back-end of the company's digital operations using programming languages such as C++, HTML, Javascript and Python. In harnessing these skills, Ohenewaa runs the daily business operations of SADK Industries working alongside Jared Scott, Jesus Aguayo and Sadiyah Khan.
+
 # Jesus Aguayo
 <div align="center">
    <!-- reminder to add an image! -->
